@@ -1,0 +1,13 @@
+node_modules
+.idea
+.DS_Store
+.hintrc
+.gitpod.yml 
+.env
+node_modules/
+pnpm-lock.yaml
+.vscode/
+dist/
+coverage/
+*.log
+Procfile
